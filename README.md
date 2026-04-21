@@ -25,7 +25,7 @@ It acts natively *as a skill*. It leverages the AI agent's *own* reasoning and c
 Since this project itself is an AI Skill, you just need to tell your AI assistant (Claude Code, etc.) to use it!
 
 Just ask your AI:
-> "帮我检查一下我安装的技能有没有冲突" (Please check if my installed skills have any conflicts)
+> "Please check if my installed skills have any conflicts"
 
 The AI will automatically trigger the `skill-conflict-checker` skill, ask which directories to scan, ask whether to compare skills across directories, run `python3 scan.py` with the selected `--dir` arguments, analyze the JSON natively, and reply with the results!
 
